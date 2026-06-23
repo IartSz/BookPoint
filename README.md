@@ -351,13 +351,4 @@ git push
 
 ---
 
-## 📌 Pendientes y notas
-
-- **Ruta de `ms-traslado`:** el repositorio `Trasladar` (puerto `8088`) no documenta su ruta base; aquí se asume `/api/v1/traslados`. **Confirmar** con el predicate real del gateway.
-- **Puerto de `ms-pedidos`:** el README de `BookPoint-pedidos` mezcla `8081` y `8093` en distintas secciones. El puerto correcto es **`8081`** (lo confirma `ms-envio`, que lo consulta en `8081`); `8093` corresponde a `ms-bodega`.
-- **`ms-direccion`:** el README de `ms-pedidos` menciona un `ms-direccion`, pero no existe como repositorio independiente. Las direcciones se manejan dentro de los servicios de carro/pedido/envío.
-- **Versiones de Java mixtas:** los servicios de IartSz declaran Java 17+ y los de dapicarte Java 24. Verificar que el entorno de despliegue soporte la versión más alta.
-
----
-
 *Proyecto **BookPoint** — Arquitectura de microservicios con Spring Boot y Spring Cloud Gateway.*
