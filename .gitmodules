@@ -1,0 +1,39 @@
+[submodule "api-gateway"]
+	path = api-gateway
+	url = https://github.com/IartSz/BookPoint-API.git
+[submodule "ms-usuario"]
+	path = ms-usuario
+	url = https://github.com/IartSz/usuario.git
+[submodule "ms-carro"]
+	path = ms-carro
+	url = https://github.com/IartSz/carro.git
+[submodule "ms-cupones"]
+	path = ms-cupones
+	url = https://github.com/IartSz/cupones.git
+[submodule "ms-pedidos"]
+	path = ms-pedidos
+	url = https://github.com/IartSz/BookPoint-pedidos.git
+[submodule "ms-autentificacion"]
+	path = ms-autentificacion
+	url = https://github.com/dapicarte/autentificacion.git
+[submodule "ms-catalogo"]
+	path = ms-catalogo
+	url = https://github.com/dapicarte/catalogo.git
+[submodule "ms-inventario"]
+	path = ms-inventario
+	url = https://github.com/dapicarte/inventario.git
+[submodule "ms-sucursal"]
+	path = ms-sucursal
+	url = https://github.com/dapicarte/sucursal.git
+[submodule "ms-bodega"]
+	path = ms-bodega
+	url = https://github.com/dapicarte/bodega.git
+[submodule "ms-envio"]
+	path = ms-envio
+	url = https://github.com/dapicarte/envio.git
+[submodule "ms-soporte"]
+	path = ms-soporte
+	url = https://github.com/Maxwell-RT/Soporte.git
+[submodule "ms-traslado"]
+	path = ms-traslado
+	url = https://github.com/Maxwell-RT/Trasladar.git
